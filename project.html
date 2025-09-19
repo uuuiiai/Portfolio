@@ -1,0 +1,201 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Project</title>
+
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- External CSS file -->
+    <link rel="stylesheet" href="css/project.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo"><span class="highlight">John Ronald Marcelino</span> / 1ST YEAR COMPUTER SCIENTIST</div>
+        <!-- Desktop navigation -->
+        <nav class="desktop-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li class="dropdown">
+                    <a>Works ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="project.html">Projects</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="reflection.html">Reflection</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </li>
+                <li><a href="contacts.html">Contact</a></li>
+                <li class="dropdown">
+                    <a>About Me ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="achievements.html">Achievements</a></li>
+                        <li><a href="experience.html">Experience</a></li>
+                        <li><a href="skills.html">Skills</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Hamburger icon for mobile menu -->
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <div class="side-menu" id="sideMenu">
+        <button class="close-btn" id="closeBtn">&times;</button>
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="project.html">Projects</a>
+        <a href="blog.html">Blog</a>
+        <a href="reflection.html">Reflection</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contacts.html">Contact</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="experience.html">Experience</a>
+        <a href="skills.html">Skills</a>
+    </div>
+
+    <!--  Projects Section -->
+    <section id="projects">
+        <h1 class="section-title">My Projects</h1>
+        <div class="projects-grid">
+
+            <!-- Project Card 1 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="images/project1img1.jpg" alt="Collision Logic">
+                </div>
+                <div class="project-details">
+                    <h2>Collision Logic</h2>
+                    <p>
+                        My first Roblox project back in Grade 9 a simple game with collision-based damage and basic animation systems.
+                        It was my first step into learning game logic and scripting.
+                    </p>
+
+                    <!-- Tech stack badges -->
+                    <div class="tech-stack">
+                        <span>Roblox Studio</span>
+                        <span>Lua</span>
+                        <span>Collision Logic</span>
+                        <span>Animation System</span>
+                    </div>
+
+                    <!-- Info table -->
+                    <table class="project-info">
+                        <tr><th>Date Created</th><td>July 2021</td></tr>
+                        <tr><th>Language Used</th><td>Lua</td></tr>
+                        <tr><th>Team Size</th><td>Solo</td></tr>
+                        <tr><th>Duration</th><td>3 Days</td></tr>
+                    </table>
+
+                    <!-- Button -->
+                    <a href="https://www.roblox.com/games/7029738828/My-hero-academia-Testing" target="_blank" class="project-btn">View Project</a>
+                </div>
+            </div>
+
+            <!-- Project Card 2 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="images/project2img1.jpg" alt="RPG System Framework">
+                </div>
+                <div class="project-details">
+                    <h2>RPG System Framework</h2>
+                    <p>
+                        A framework designed to support RPG-style games with core systems such as quests, player statistics, and basic RPG mechanics.
+                        Built as a flexible foundation that developers can expand to create more immersive role-playing experiences.
+                    </p>
+
+                    <!-- Tech stack badges -->
+                    <div class="tech-stack">
+                        <span>Roblox Studio</span>
+                        <span>Lua</span>
+                        <span>Quest System</span>
+                        <span>Stats Framework</span>
+                        <span>RPG Mechanics</span>
+                    </div>
+
+                    <!-- Info table -->
+                    <table class="project-info">
+                        <tr><th>Date Created</th><td>September 2021</td></tr>
+                        <tr><th>Language Used</th><td>Lua</td></tr>
+                        <tr><th>Team Size</th><td>Solo</td></tr>
+                        <tr><th>Duration</th><td>7 Days</td></tr>
+                    </table>
+
+                    <!-- Button -->
+                    <a href="https://www.roblox.com/games/7502299012/Testing-Create" target="_blank" class="project-btn">View Project</a>
+                </div>
+            </div>
+
+            <!-- Project Card 3 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="images/project3img1.jpg" alt="TCG Core Framework">
+                </div>
+                <div class="project-details">
+                    <h2>TCG Core Framework</h2>
+                    <p>
+                        A basic turn-based card game system with trap cards and damage mechanics, built to handle card interactions and game flow.
+                    </p>
+
+                    <!-- Tech stack badges -->
+                    <div class="tech-stack">
+                        <span>Roblox Studio</span>
+                        <span>Lua</span>
+                        <span>Turn-based Logic</span>
+                        <span>Card Mechanics</span>
+                        <span>Traps & Damage</span>
+                    </div>
+
+                    <!-- Info table -->
+                    <table class="project-info">
+                        <tr><th>Date Created</th><td>Aug 2025</td></tr>
+                        <tr><th>Language Used</th><td>Lua</td></tr>
+                        <tr><th>Team Size</th><td>Solo</td></tr>
+                        <tr><th>Duration</th><td>3 Days</td></tr>
+                    </table>
+
+                    <!-- Button -->
+                    <a href="#" class="project-btn">View Project</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>Contact</h3>
+                <p>Email: <a href="mailto:ronaldmarcelino1204@gmail.com">ronaldmarcelino1204@gmail.com</a></p>
+                <p>Phone: +63 994 647 1571</p>
+            </div>
+            <div class="footer-form">
+                <h3>Send me a message</h3>
+                <form id="contact-form" action="https://formspree.io/f/mgvzdgoz" method="POST">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="_replyto" placeholder="Your Email" required>
+                    <textarea name="message" placeholder="Your Message" required></textarea>
+                    <button type="submit">Send</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 John Ronald Marcelino. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- External JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
